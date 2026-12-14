@@ -1,0 +1,358 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Jan Kowalski",
+      "email": "jan.kowalski@magazyn.pl",
+      "password": "haslo123"
+    },
+    {
+      "id": "2",
+      "name": "Anna Nowak",
+      "email": "anna.nowak@magazyn.pl",
+      "password": "haslo123"
+    },
+    {
+      "id": "3",
+      "name": "Piotr Zieliński",
+      "email": "piotr.zielinski@magazyn.pl",
+      "password": "haslo123"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Elektronika"
+    },
+    {
+      "id": "2",
+      "name": "Materiały biurowe"
+    },
+    {
+      "id": "3",
+      "name": "Akcesoria"
+    },
+    {
+      "id": "4",
+      "name": "Eksploatacja"
+    },
+    {
+      "id": "5",
+      "name": "Opakowania i wysyłka"
+    },
+    {
+      "id": "6",
+      "name": "Narzędzia serwisowe"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "sku": "EL-001",
+      "name": "Klawiatura mechaniczna",
+      "categoryId": "1",
+      "quantity": 24,
+      "minQuantity": 5,
+      "unit": "szt."
+    },
+    {
+      "id": "2",
+      "sku": "AK-014",
+      "name": "Kabel USB-C 2m",
+      "categoryId": "3",
+      "quantity": 4,
+      "minQuantity": 10,
+      "unit": "szt."
+    },
+    {
+      "id": "3",
+      "sku": "MB-003",
+      "name": "Papier ksero A4 (ryza)",
+      "categoryId": "2",
+      "quantity": 42,
+      "minQuantity": 15,
+      "unit": "op."
+    },
+    {
+      "id": "4",
+      "sku": "EK-009",
+      "name": "Toner czarny HP 85A",
+      "categoryId": "4",
+      "quantity": 0,
+      "minQuantity": 2,
+      "unit": "szt."
+    },
+    {
+      "id": "5",
+      "sku": "EL-012",
+      "name": "Mysz bezprzewodowa",
+      "categoryId": "1",
+      "quantity": 15,
+      "minQuantity": 5,
+      "unit": "szt."
+    },
+    {
+      "id": "6",
+      "sku": "MB-018",
+      "name": "Zszywacz biurowy",
+      "categoryId": "2",
+      "quantity": 3,
+      "minQuantity": 5,
+      "unit": "szt."
+    },
+    {
+      "id": "7",
+      "sku": "EL-019",
+      "name": "Monitor 27\" IPS",
+      "categoryId": "1",
+      "quantity": 8,
+      "minQuantity": 3,
+      "unit": "szt."
+    },
+    {
+      "id": "8",
+      "sku": "EL-024",
+      "name": "Stacja dokująca USB-C",
+      "categoryId": "1",
+      "quantity": 5,
+      "minQuantity": 5,
+      "unit": "szt."
+    },
+    {
+      "id": "9",
+      "sku": "MB-021",
+      "name": "Segregator A4 75mm",
+      "categoryId": "2",
+      "quantity": 30,
+      "minQuantity": 10,
+      "unit": "szt."
+    },
+    {
+      "id": "10",
+      "sku": "MB-029",
+      "name": "Karteczki samoprzylepne",
+      "categoryId": "2",
+      "quantity": 4,
+      "minQuantity": 10,
+      "unit": "op."
+    },
+    {
+      "id": "11",
+      "sku": "AK-022",
+      "name": "Adapter HDMI–USB-C",
+      "categoryId": "3",
+      "quantity": 0,
+      "minQuantity": 4,
+      "unit": "szt."
+    },
+    {
+      "id": "12",
+      "sku": "AK-027",
+      "name": "Podkładka pod mysz XL",
+      "categoryId": "3",
+      "quantity": 18,
+      "minQuantity": 6,
+      "unit": "szt."
+    },
+    {
+      "id": "13",
+      "sku": "AK-031",
+      "name": "Uchwyt biurkowy na monitor",
+      "categoryId": "3",
+      "quantity": 7,
+      "minQuantity": 3,
+      "unit": "szt."
+    },
+    {
+      "id": "14",
+      "sku": "EK-015",
+      "name": "Baterie AA alkaliczne (8 szt.)",
+      "categoryId": "4",
+      "quantity": 12,
+      "minQuantity": 5,
+      "unit": "op."
+    },
+    {
+      "id": "15",
+      "sku": "EK-020",
+      "name": "Czyściwo przemysłowe bezpyłowe",
+      "categoryId": "4",
+      "quantity": 2,
+      "minQuantity": 5,
+      "unit": "kg"
+    },
+    {
+      "id": "16",
+      "sku": "OP-001",
+      "name": "Karton wysyłkowy 40×30×20",
+      "categoryId": "5",
+      "quantity": 65,
+      "minQuantity": 20,
+      "unit": "szt."
+    },
+    {
+      "id": "17",
+      "sku": "OP-005",
+      "name": "Folia stretch czarna",
+      "categoryId": "5",
+      "quantity": 3,
+      "minQuantity": 8,
+      "unit": "kg"
+    },
+    {
+      "id": "18",
+      "sku": "OP-011",
+      "name": "Taśma pakowa akrylowa (6 szt.)",
+      "categoryId": "5",
+      "quantity": 0,
+      "minQuantity": 5,
+      "unit": "op."
+    }
+  ],
+  "movements": [
+    {
+      "id": "1",
+      "productId": "16",
+      "userId": "3",
+      "type": "in",
+      "quantity": 80,
+      "note": "Dostawa początkowa FV/2026/098",
+      "createdAt": "2026-11-24T08:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "productId": "17",
+      "userId": "3",
+      "type": "in",
+      "quantity": 10,
+      "note": "Dostawa materiałów pakowych",
+      "createdAt": "2026-11-26T10:15:00.000Z"
+    },
+    {
+      "id": "3",
+      "productId": "16",
+      "userId": "2",
+      "type": "out",
+      "quantity": 15,
+      "note": "Wysyłki listopadowe",
+      "createdAt": "2026-11-28T14:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "productId": "7",
+      "userId": "1",
+      "type": "in",
+      "quantity": 5,
+      "note": "Dostawa sprzętu biurowego FV/2026/105",
+      "createdAt": "2026-12-01T09:10:00.000Z"
+    },
+    {
+      "id": "5",
+      "productId": "17",
+      "userId": "3",
+      "type": "out",
+      "quantity": 7,
+      "note": "Pakowanie palet — magazyn B",
+      "createdAt": "2026-12-02T13:45:00.000Z"
+    },
+    {
+      "id": "6",
+      "productId": "14",
+      "userId": "2",
+      "type": "in",
+      "quantity": 10,
+      "note": "Uzupełnienie zapasu biura",
+      "createdAt": "2026-12-03T11:00:00.000Z"
+    },
+    {
+      "id": "7",
+      "productId": "6",
+      "userId": "2",
+      "type": "out",
+      "quantity": 4,
+      "note": "Wyposażenie działu sprzedaży",
+      "createdAt": "2026-12-04T16:20:00.000Z"
+    },
+    {
+      "id": "8",
+      "productId": "1",
+      "userId": "1",
+      "type": "in",
+      "quantity": 10,
+      "note": "Uzupełnienie zapasu",
+      "createdAt": "2026-12-05T09:05:00.000Z"
+    },
+    {
+      "id": "9",
+      "productId": "2",
+      "userId": "1",
+      "type": "out",
+      "quantity": 6,
+      "note": "Nowe stanowiska IT",
+      "createdAt": "2026-12-07T11:20:00.000Z"
+    },
+    {
+      "id": "10",
+      "productId": "4",
+      "userId": "2",
+      "type": "out",
+      "quantity": 2,
+      "note": "Dział księgowości",
+      "createdAt": "2026-12-07T15:40:00.000Z"
+    },
+    {
+      "id": "11",
+      "productId": "3",
+      "userId": "1",
+      "type": "in",
+      "quantity": 20,
+      "note": "Dostawa FV/2026/114",
+      "createdAt": "2026-12-08T08:15:00.000Z"
+    },
+    {
+      "id": "12",
+      "productId": "11",
+      "userId": "1",
+      "type": "out",
+      "quantity": 4,
+      "note": "Sale konferencyjne",
+      "createdAt": "2026-12-09T12:30:00.000Z"
+    },
+    {
+      "id": "13",
+      "productId": "5",
+      "userId": "1",
+      "type": "in",
+      "quantity": 5,
+      "note": "Dostawa FV/2026/120",
+      "createdAt": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "id": "14",
+      "productId": "15",
+      "userId": "3",
+      "type": "out",
+      "quantity": 3,
+      "note": "",
+      "createdAt": "2026-12-11T15:10:00.000Z"
+    },
+    {
+      "id": "15",
+      "productId": "18",
+      "userId": "3",
+      "type": "out",
+      "quantity": 5,
+      "note": "Pakowanie zamówień przedświątecznych",
+      "createdAt": "2026-12-12T08:50:00.000Z"
+    },
+    {
+      "id": "16",
+      "productId": "9",
+      "userId": "2",
+      "type": "in",
+      "quantity": 15,
+      "note": "Dostawa FV/2026/126",
+      "createdAt": "2026-12-14T09:20:00.000Z"
+    }
+  ]
+}
